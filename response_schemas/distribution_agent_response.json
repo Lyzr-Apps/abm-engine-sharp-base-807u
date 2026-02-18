@@ -1,0 +1,42 @@
+{
+  "agent_name": "Distribution Agent",
+  "agent_id": "69959a17f77e037f6b9dfabd",
+  "description": "Sends approved email sequences via Gmail and posts approved content to Twitter; handles scheduling and delivery confirmation",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "distribution_id": "string",
+    "total_items": "number",
+    "successful": "number",
+    "failed": "number",
+    "results": [
+      {
+        "contact_name": "string",
+        "channel": "string",
+        "content_type": "string",
+        "status": "string",
+        "message": "string",
+        "timestamp": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "distribution_id": "sample string",
+    "total_items": 0,
+    "successful": 0,
+    "failed": 0,
+    "results": [
+      {
+        "contact_name": "sample string",
+        "channel": "sample string",
+        "content_type": "sample string",
+        "status": "sample string",
+        "message": "sample string",
+        "timestamp": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

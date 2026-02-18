@@ -1,0 +1,69 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Campaign Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "manager_agent",
+        "type": "Agent",
+        "label": "Campaign Content Manager",
+        "nodeCategory": "agent",
+        "agent_id": "699599e73e14d1dede75f373"
+      },
+      {
+        "id": "analyzer_agent",
+        "type": "Agent",
+        "label": "Contact & Intent Analyzer",
+        "nodeCategory": "agent",
+        "agent_id": "699599cb0011f1752bbed0e5"
+      },
+      {
+        "id": "email_agent",
+        "type": "Agent",
+        "label": "Email Sequence Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699599cb1b2656678a5fc5de"
+      },
+      {
+        "id": "social_agent",
+        "type": "Agent",
+        "label": "Social Content Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699599cb34d23932693a7fee"
+      },
+      {
+        "id": "distribution_agent",
+        "type": "Agent",
+        "label": "Distribution Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69959a17f77e037f6b9dfabd"
+      },
+      {
+        "id": "logger_agent",
+        "type": "Agent",
+        "label": "Activity Logger Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69959a0445c0d653e86260d8"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Campaign Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "manager_agent" },
+      { "source": "manager_agent", "target": "analyzer_agent" },
+      { "source": "manager_agent", "target": "email_agent" },
+      { "source": "manager_agent", "target": "social_agent" },
+      { "source": "manager_agent", "target": "distribution_agent" },
+      { "source": "distribution_agent", "target": "logger_agent" },
+      { "source": "logger_agent", "target": "output_node" }
+    ]
+  }
+}

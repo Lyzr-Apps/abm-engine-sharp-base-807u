@@ -1,0 +1,52 @@
+{
+  "agents": {
+    "campaign_content_manager": {
+      "agent_id": "699599e73e14d1dede75f373",
+      "name": "Campaign Content Manager",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "699599cb0011f1752bbed0e5",
+        "699599cb1b2656678a5fc5de",
+        "699599cb34d23932693a7fee"
+      ]
+    },
+    "contact_intent_analyzer": {
+      "agent_id": "699599cb0011f1752bbed0e5",
+      "name": "Contact & Intent Analyzer",
+      "type": "sub-agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    "email_sequence_agent": {
+      "agent_id": "699599cb1b2656678a5fc5de",
+      "name": "Email Sequence Agent",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-5.2"
+    },
+    "social_content_agent": {
+      "agent_id": "699599cb34d23932693a7fee",
+      "name": "Social Content Agent",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-5.2"
+    },
+    "distribution_agent": {
+      "agent_id": "69959a17f77e037f6b9dfabd",
+      "name": "Distribution Agent",
+      "type": "independent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "tools": ["GMAIL_SEND_EMAIL", "TWITTER_CREATION_OF_A_POST", "TWITTER_USER_LOOKUP_ME"]
+    },
+    "activity_logger": {
+      "agent_id": "69959a0445c0d653e86260d8",
+      "name": "Activity Logger Agent",
+      "type": "independent",
+      "provider": "Google",
+      "model": "gemini-2.5-pro"
+    }
+  }
+}

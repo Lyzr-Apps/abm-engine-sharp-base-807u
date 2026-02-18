@@ -1,0 +1,48 @@
+{
+  "agent_name": "Activity Logger Agent",
+  "agent_id": "69959a0445c0d653e86260d8",
+  "description": "Compiles and summarizes all campaign actions -- content generated, emails sent, social posts published -- into a structured activity log with timestamps and status",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "log_id": "string",
+    "campaign_summary": {
+      "total_actions": "number",
+      "emails_sent": "number",
+      "tweets_posted": "number",
+      "linkedin_posts_created": "number",
+      "success_rate": "string"
+    },
+    "entries": [
+      {
+        "timestamp": "string",
+        "action": "string",
+        "contact_name": "string",
+        "channel": "string",
+        "content_preview": "string",
+        "status": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "log_id": "sample string",
+    "campaign_summary": {
+      "total_actions": 0,
+      "emails_sent": 0,
+      "tweets_posted": 0,
+      "linkedin_posts_created": 0,
+      "success_rate": "sample string"
+    },
+    "entries": [
+      {
+        "timestamp": "sample string",
+        "action": "sample string",
+        "contact_name": "sample string",
+        "channel": "sample string",
+        "content_preview": "sample string",
+        "status": "sample string"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "agent_name": "Campaign Content Manager",
+  "agent_id": "699599e73e14d1dede75f373",
+  "description": "Coordinates sub-agents to analyze contact/intent data and generate personalized multi-channel ABM content; aggregates all drafts into a unified campaign output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "campaign_id": "string",
+    "total_contacts": "number",
+    "contacts": [
+      {
+        "name": "string",
+        "email": "string",
+        "company": "string",
+        "role": "string",
+        "buying_stage": "string",
+        "email_sequence": [
+          {
+            "step": "number",
+            "subject": "string",
+            "preview_text": "string",
+            "body": "string",
+            "cta": "string",
+            "send_day": "number"
+          }
+        ],
+        "linkedin_post": {
+          "content": "string",
+          "hashtags": [
+            "string"
+          ]
+        },
+        "twitter_post": {
+          "content": "string"
+        }
+      }
+    ],
+    "status": "string"
+  },
+  "example_response": {
+    "campaign_id": "sample string",
+    "total_contacts": 0,
+    "contacts": [
+      {
+        "name": "sample string",
+        "email": "sample string",
+        "company": "sample string",
+        "role": "sample string",
+        "buying_stage": "sample string",
+        "email_sequence": [
+          {
+            "step": 0,
+            "subject": "sample string",
+            "preview_text": "sample string",
+            "body": "sample string",
+            "cta": "sample string",
+            "send_day": 0
+          }
+        ],
+        "linkedin_post": {
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ]
+        },
+        "twitter_post": {
+          "content": "sample string"
+        }
+      }
+    ],
+    "status": "sample string"
+  }
+}
